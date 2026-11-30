@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./logo-udi.png" alt="Logo UDI" width="442"/>
+</p>
+
 # BLEA Motion Library (BML-v1)
  
 ### A Multi-Actor Colombian Sign Language Motion Library for GR00T-Compatible Humanoid Imitation: Ready-to-Use Motion Capture for Sim-to-Sim and Sim-to-Real
