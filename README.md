@@ -10,7 +10,7 @@
 Department of Systems Engineering, Universidad de Investigación y Desarrollo (UDI), Bucaramanga, Colombia
 Contact: cbarajas@udi.edu.co
  
-[![DOI](https://img.shields.io/badge/DOI-pending-lightgrey)](#citation)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24696479.svg)](https://doi.org/10.5281/zenodo.24696479)
 [![arXiv](https://img.shields.io/badge/arXiv-pending-lightgrey)](#citation)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-blue)](#license)
 [![Code: Apache 2.0](https://img.shields.io/badge/code-Apache%202.0-blue)](#license)
